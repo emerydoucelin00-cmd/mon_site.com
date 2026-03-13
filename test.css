@@ -1,0 +1,216 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+     font-family:  Helvetica;
+}
+/* SECTION HEADER */
+nav{
+    background: linear-gradient(to right,#FF8700 ,#7524AF);
+    display: flex;
+    justify-content: space-around;
+    size: adjust 16px;;
+   box-shadow:3px 5px 20px rgba(0,0,0,0.1);
+    padding-top: 20px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    padding: 30px; 
+    gap: 30px;
+    justify-content: center; 
+}
+nav ul li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: rgb(241, 129, 48);
+}
+.btn{
+    background-color: #7524AF;
+    padding: 15px ;
+    color: white;
+    border-radius: 10px;   
+}
+.btn:hover{
+    color: rgb(11, 11, 115);
+}
+/* SECTION  HERO */
+.hero{
+    background: linear-gradient(to right,#FF8700 ,#7524AF);
+    height: 90vh; /*la taille de l'ecran*/
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    color: white;   
+}
+.btn-hero{
+    background: linear-gradient(to right,#7524AF,#FF8700);
+    padding: 15px ;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;  
+}
+h1{
+    margin-bottom: 10px;
+    font-size: 40px;
+}
+p{
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+.logo img
+{
+width: 70px;
+margin-left: 25px;   
+}
+/* SECTION POURQUOI NOUS */
+.pourquoi{
+    text-align: center;
+    color: #7524AF;
+    padding: 60px 60px;
+    height: 90vh;
+    background-image: url('../IMAGES/Bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+
+}
+.intro{
+    max-width: 900px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+.img{
+    width: 400px;
+    float: left;
+    size-adjust: 16px;
+    margin-left: 150px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transform:translateY(-10px);
+}
+.img img{
+    width: 100%;
+    border-radius: 13px;
+}
+.text{
+    width: 320px;
+    background-color: #FF8700;
+    color: #ffffff;
+    float: right;
+    padding: 20px;
+    text-align: left;
+    height: 360px;
+    margin-right: 150px;
+    border-radius: 13px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transform:translateY(-10px);
+}
+.text h2{
+    background-color: #7524AF;
+    padding-left: 10px;
+    border-radius: 5px;
+      
+}
+.text P{
+    font-size:15px;
+    line-height:1.6;
+    margin-top: 15px;
+}
+/* SECTION ACTUALITE */
+.actualite{
+    text-align: center;
+}
+.cont-actu{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: nowrap;
+    
+}
+.cart{
+    width: 340px;
+    transition:0.3s;
+    padding: 90px 20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+   
+}
+.cart img{
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    border: 4px solid #7524AF;
+    
+}
+.cart p{
+
+padding:20px;
+font-size:14px;
+line-height:1.6;
+color:#1a3b6b;
+
+}
+.cart:hover{
+color: #FF8700;
+transform:translateY(-10px);
+
+}
+/* SECTION ILS NOUS EN FAIT CONFIANCE  */
+.nous{
+    height: 50vh;
+}
+.nous-ils{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    margin-top: 15px;
+    
+}
+.part{
+    width: 200px;
+    transition: 0.2s;
+    padding: 15px;
+}
+.nous h2{
+    margin-top: 30px;
+    text-align: center;
+}
+.part:hover{
+    opacity:1;
+    transform:scale(1.1);
+}
+/* FOOTER */
+.footer{
+    background: linear-gradient(to right,#FF8700 ,#7524AF);
+    color:white;
+    padding:60px 20px;
+}
+.contenair{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.foot-col ul{
+    list-style: none;
+    text-align: left;
+}
+#Contact{
+    text-align: left;
+}
+
+.foot-bottom{
+    margin-top: 30px;
+    align-items: flex-start;
+}
+fieldset{
+    border-radius: 7px;
+    border:2px solid #ffffff;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
